@@ -1,9 +1,8 @@
-# PDF Security Manager v1.0
+# PDF Security Manager v1.1
 [English](README.md) | [中文](README.zh-CN.md)
 
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Documentation](https://img.shields.io/badge/docs-available-brightgreen)](https://github.com/yourusername/PDF-Security-Manager/wiki)
 
 A professional-grade PDF security management tool that provides comprehensive document protection and permission control. Built with PyQt5 and PyPDF2, this application offers an intuitive graphical interface for managing PDF document security settings.
 
@@ -43,7 +42,7 @@ A professional-grade PDF security management tool that provides comprehensive do
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/PDF-Security-Manager.git
+git clone https://github.com/ChuChenlyc/PDF-Security-Manager.git
 cd PDF-Security-Manager
 ```
 
@@ -88,7 +87,7 @@ python pdf_encryptor.py
 
 ## 📝 Documentation
 
-For detailed documentation, please visit our [Wiki](https://github.com/yourusername/PDF-Security-Manager/wiki).
+For detailed documentation, please visit the [repository wiki](https://github.com/ChuChenlyc/PDF-Security-Manager/wiki).
 
 ## 🤝 Contributing
 
@@ -106,4 +105,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, please open an issue in the [GitHub repository](https://github.com/yourusername/PDF-Security-Manager/issues). 
+For support, please open an issue in the [GitHub repository](https://github.com/ChuChenlyc/PDF-Security-Manager/issues).
